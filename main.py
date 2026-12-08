@@ -6,6 +6,8 @@ Deterministic: the same line, byte for byte, on every run.
 
 import os
 
+# The joke turns on the second clause: the satellites are just as lost as
+# the driver, and their confidence is the whole punchline.
 LINE = "I have asked the satellites for help. They are also lost, but they sound very confident about it."
 
 
